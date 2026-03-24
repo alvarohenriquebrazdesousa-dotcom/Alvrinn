@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Banco Henrique Pelé</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Banco Henrique Pelé</h1>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Conta</a>
+    <a href="#">Transferências</a>
+    <a href="#">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <section class="login">
+    <h2>Acesse sua conta</h2>
+    <input type="text" id="usuario" placeholder="Usuário">
+    <input type="password" id="senha" placeholder="Senha">
+    <button onclick="login()">Entrar</button>
+    <p id="mensagem"></p>
+  </section>
+
+  <section class="dashboard" id="dashboard">
+    <h2>Bem-vindo!</h2>
+    <p>Saldo: R$ <span id="saldo">1000.00</span></p>
+    
+    <h3>Transferir</h3>
+    <input type="number" id="valor" placeholder="Valor">
+    <button onclick="transferir()">Transferir</button>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Banco Henrique Pelé</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
